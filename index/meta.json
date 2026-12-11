@@ -1,0 +1,6 @@
+{
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "n_chunks": 147,
+  "dim": 384,
+  "built_at": "2026-12-11 20:57:45"
+}

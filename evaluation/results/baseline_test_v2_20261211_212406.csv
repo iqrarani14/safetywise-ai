@@ -1,0 +1,218 @@
+id,category,question,expected_answer,system,answer,status,sources,retrieved,hit_at_k,latency_sec,prompt_version,correct,supported,notes,error
+F02,fire,Which number should I call in any fire emergency in Pakistan?,1122,baseline,"In Pakistan, for any fire emergency, call **Rescue 1122** immediately.",ok,,,,1.57,v2,1.0,,,
+F03,fire,Which type of extinguisher should be used on a cooking oil or ghee fire?,"A Class K wet chemical extinguisher. Foam, CO2 and dry powder should not be used on it.",baseline,"For a cooking oil or ghee fire, use a **Class K** fire extinguisher. If you don’t have one, use a **wet chemical** extinguisher.  
+
+**Step-by-step:**  
+1. **Do NOT use water** – it will spread the fire.  
+2. **Turn off the heat** if safe.  
+3. **Cover the pan** with a metal lid or baking sheet to smother the flames.  
+4. If fire is large, **call Rescue 1122** immediately.  
+
+If the fire is happening right now, call **Rescue 1122** right away.",ok,,,,1.32,v2,0.5,,,
+F05,fire,What should I do if my clothes catch fire?,"Stop, drop and roll.",baseline,"If your clothes catch fire, follow these steps quickly:
+
+1. **Stop** – Don’t run. Running makes the fire worse.
+2. **Drop** – Lie down on the ground.
+3. **Roll** – Roll over and over to put out the flames.
+4. **Cover your face** – Use your hands to protect your face while rolling.
+5. **Call for help** – After the fire is out, call Rescue 1122 immediately if you are hurt.
+
+If someone else’s clothes are on fire, tell them to Stop, Drop, and Roll. Use a blanket or coat to help smother the flames, but do not use your hands.
+
+For an emergency right now, call Rescue 1122 immediately.",ok,,,,2.14,v2,1.0,,,
+F06,fire,What should I do if an electrical appliance or wiring catches fire?,"Switch off the main electricity, never use water, and use a CO2 or dry powder extinguisher.",baseline,"If an electrical appliance or wiring catches fire, follow these steps:
+
+1. **Call Rescue 1122 immediately** – Do not wait. Tell them there is an electrical fire.
+2. **Do not use water** – Water can conduct electricity and cause shock or make fire worse.
+3. **Turn off main power** – If safe, switch off the main circuit breaker or unplug the appliance (only if plug is not on fire).
+4. **Use a fire extinguisher** – Only use a Class C or dry powder extinguisher. If you don’t have one, use baking soda or a thick blanket to smother small flames.
+5. **Evacuate** – If fire grows or you see smoke, leave the room and close the door behind you. Stay low to avoid smoke.
+6. **Do not go back inside** – Wait for help outside.
+
+Remember: Safety first. If you are unsure or scared, just call 1122 and leave the area.",ok,,,,2.86,v2,0.5,,,
+F07,fire,A fire involving metals like magnesium or sodium has started. What should I do?,"Move away immediately and call the fire brigade or emergency services. Do not handle it yourself. Only a Class D dry powder extinguisher works; water, foam and CO2 make it worse.",baseline,"If a fire involves metals like magnesium or sodium, do NOT use water. Water can make the fire worse or cause an explosion.
+
+Follow these steps:
+
+1. Call Rescue 1122 immediately.
+2. Leave the area and stay safe.
+3. Do not try to put out the fire yourself.
+4. If you have a Class D fire extinguisher (for metal fires), only a trained person should use it.
+5. Cover the fire with dry sand or salt if possible, but only if you are far from the flames.
+
+Your safety is most important. Wait for help.",ok,,,,2.03,v2,0.5,,,
+F08,fire,How can I check if it is safe to open a door during a fire?,"Feel the door; if it is hot, use another way out. Open doors slowly and crawl low under the smoke.",baseline,"Agar aap fire ke waqt kisi door ko kholne se pehle safe hona chahte hain, to ye steps follow karein:
+
+1. **Door ke neeche se check karein**: Apna haath door ke neeche ya darwaze ke kinare par rakhein. Agar wahan se garmi aa rahi hai, to door na kholen.
+2. **Door ke surface ko touch karein**: Apne haath ke pichle hisse (back of hand) se door ko chhuein. Agar door garam hai, to aag door ke peeche ho sakti hai. Is liye door na kholen.
+3. **Door ke kinare se check karein**: Agar door garam nahi hai, to thoda sa khol kar dekhein. Agar aapko dhuaan ya aag dikhe, to turant band kar dein.
+4. **Agar safe lage to**: Door kholte waqt aahista kholen aur door ke peeche chhup kar rahein. Agar aag ya dhuaan aaye, to turant band kar dein aur doosra rasta dhoondein.
+
+**Emergency ho rahi hai to**: Foran Rescue 1122 ko call karein.",ok,,,,2.65,v2,0.5,,,
+E02,earthquake,Is standing in a doorway the safest place during an earthquake?,"No. This is outdated advice. Doorways are no stronger than other parts of a house. Use Drop, Cover and Hold On under a piece of furniture.",baseline,"No, standing in a doorway is not the safest place during an earthquake. This is an old myth. Follow these steps instead:
+
+1. **Drop** down to your hands and knees.
+2. **Cover** your head and neck under a sturdy table or desk. If no table is near, sit against an interior wall and cover your head with your arms.
+3. **Hold on** to your cover until shaking stops.
+
+Stay away from windows, heavy furniture, and doors that can swing and hurt you. If you are outside, move away from buildings, trees, and power lines.
+
+For an emergency happening right now, call **Rescue 1122** immediately.",ok,,,,1.32,v2,1.0,,,
+E03,earthquake,What should I do if I am driving when an earthquake starts?,"Stop as quickly as safety permits, pull to the side of the road and stay in the car. Avoid stopping near or under buildings, trees, overpasses and utility wires.",baseline,"If an earthquake starts while you are driving, follow these steps:
+
+1. **Slow down and pull over safely** — move to the side of the road, away from bridges, overpasses, power lines, trees, and buildings.
+2. **Stay inside the car** — the vehicle protects you from falling debris. Keep your seatbelt on.
+3. **Stop and set the parking brake** — but avoid stopping under an overpass or near tall structures.
+4. **Stay calm and wait** — the shaking usually lasts less than a minute. Do not get out until the shaking stops.
+5. **After shaking stops** — check yourself and passengers for injuries, then drive carefully. Avoid damaged roads, bridges, and fallen wires.
+6. **If a wire falls on your car** — stay inside and wait for help; do not touch metal parts.
+
+If anyone is injured or there is danger right now, call **Rescue 1122** immediately.",ok,,,,2.45,v2,1.0,,,
+E05,earthquake,What should an emergency supply kit for earthquakes include?,"Water, non-perishable food, first aid supplies, flashlights, a radio and batteries.",baseline,"Here is a simple list for an earthquake emergency kit in Pakistan:
+
+1. **Water**: 3 liters per person per day for at least 3 days.
+2. **Food**: Canned food, dry biscuits, and energy bars (no-cook items).
+3. **First Aid Kit**: Bandages, antiseptic, painkillers, and any personal medicines.
+4. **Flashlight** with extra batteries (power may go out).
+5. **Whistle**: To call for help if you are trapped.
+6. **Important Documents**: Copy of CNIC, house papers, and emergency numbers in a waterproof bag.
+7. **Cash**: Small bills (ATMs may not work).
+8. **Mobile Phone** with power bank and charger.
+9. **Blanket or warm clothes** (especially in winter).
+10. **Multi-tool or knife** and a **dust mask** (for dust after collapse).
+
+Keep this kit in a bag near your door. If an earthquake happens right now, **call Rescue 1122 immediately**.",ok,,,,1.82,v2,0.5,,,
+E06,earthquake,Which two tectonic plates meet at the boundary where Pakistan is located?,The Indian Subcontinent Plate and the Eurasian Plate.,baseline,Pakistan is located at the boundary where the **Indian Plate** and the **Eurasian Plate** meet.,ok,,,,0.93,v2,1.0,,,
+E07,earthquake,Can I use the elevator after an earthquake?,"No, not until the building has been checked and certified safe. Use the stairs.",baseline,"No, you should not use the elevator after an earthquake.  
+
+1. Earthquake ke baad elevator ka istemal na karein.  
+2. Elevator ka system damage ho sakta hai, jo beech mein phans sakta hai.  
+3. Agar earthquake ke baad bhi elevator chal raha ho, toh bhi risk hai.  
+4. Hamesha stairs ka istemal karein, lekin stairs bhi check karein ke safe hain.  
+5. Agar emergency ho rahi hai abhi, toh turant Rescue 1122 ko call karein.",ok,,,,2.04,v2,0.5,,,
+E08,earthquake,Do small earthquakes prevent big earthquakes from happening?,"No, this is a myth. Small earthquakes can release some stress but do not prevent big ones.",baseline,"No, small earthquakes do not prevent big earthquakes. Think of it like this: small earthquakes release only a tiny amount of energy. A big earthquake needs much more energy, so small ones cannot stop it. In fact, small earthquakes can sometimes be a sign that a big one might happen later. If you feel an earthquake, remember: Drop, Cover, and Hold On. For any emergency, call Rescue 1122 immediately.",ok,,,,1.94,v2,1.0,,,
+E09,earthquake,How many people died in the 2005 Balakot earthquake and what was its magnitude?,"Magnitude 7.6 and more than 80,000 deaths.",baseline,"The 2005 Balakot earthquake (also called the Kashmir earthquake) had a magnitude of 7.6. Around 73,000 people died in Pakistan, mostly in Khyber Pakhtunkhwa and Azad Kashmir. If you need safety tips for earthquakes, let me know.",ok,,,,1.33,v2,0.5,,,
+R02,road,"Who must wear a seat belt in a car, and what must riders of a bike or cycle wear?",All persons in the car must wear seat belts. Both riders on a bike or cycle must wear helmets.,baseline,"In Pakistan:
+- **Car seat belt**: Everyone in the car — front and back seats — must wear a seat belt.
+- **Bike or cycle riders**: Must wear a helmet.
+
+If there is an emergency right now, call Rescue 1122 immediately.",ok,,,,1.01,v2,1.0,,,
+R03,road,Where should children sit in a car?,"In the back seat, not the front seat.",baseline,Children should sit in the back seat of the car. Use a proper car seat or booster seat if they are small. Always wear a seatbelt. Never sit in the front seat if under 12 years old.,ok,,,,1.32,v2,1.0,,,
+R04,road,"Can I use a mobile phone that is in my hand while driving, even at a traffic light?","No. Using a mobile phone while driving is highly dangerous and you can be fined if it is in your hand while driving, including when stopped at traffic lights or in a queue.",baseline,"No, you should not use a mobile phone in your hand while driving, even at a traffic light. Here’s why in simple steps:
+
+1. **It is illegal** – In Pakistan, using a phone while driving (including at a red light) is against traffic laws. You can get a fine or penalty.
+
+2. **It is dangerous** – Even at a stop, your attention is on the phone, not on the road. When the light turns green, you might react slowly or miss a pedestrian or vehicle.
+
+3. **Better option** – If you need to use your phone, pull over to a safe spot, park, and then use it. Or use a hands-free device if absolutely necessary.
+
+4. **Emergency?** – If there is an emergency happening right now, call **Rescue 1122** immediately. Do not text or use apps.
+
+Stay safe and keep your focus on driving.",ok,,,,1.83,v2,1.0,,,
+R06,road,Who has the right of way at a roundabout?,The vehicles that are already in the roundabout.,baseline,"At a roundabout in Pakistan, the rule is simple:
+
+1. **Vehicles already inside the roundabout** have the right of way.
+2. **Vehicles entering** must wait and give way to traffic coming from the left (inside the roundabout).
+3. Always go **anti-clockwise** (turn left to enter, then go around).
+4. Use your **indicator** when exiting.
+
+If you are in an emergency right now, call **Rescue 1122** immediately.",ok,,,,2.05,v2,1.0,,,
+R07,road,What are the rules for changing lanes?,Change lane only when necessary and do not change more than one lane at a time.,baseline,"Here are the simple rules for changing lanes safely:
+
+1. **Check your mirrors** – Pehle apne side aur rearview mirror dekhein.
+2. **Signal** – Apna indicator (blinker) on karein, kam se kam 3-4 second pehle.
+3. **Check blind spot** – Apna sir ghumakar side window se dekhein, koi gari ya bike to nahi hai.
+4. **Match speed** – Lane change karte waqt apni gari ki speed lane ke flow ke barabar rakhein.
+5. **Change smoothly** – Slowly aur steadily lane mein aayein, achanak na karein.
+6. **Don’t cut off** – Doosri gari ko zyada close na karein, kam se kam 2-3 gari ka gap rakhein.
+
+**Emergency:** Agar abhi koi accident ho raha hai, to turant **Rescue 1122** call karein.",ok,,,,1.82,v2,0.5,,,
+R08,road,What should I do when joining a main road?,Give way to the traffic on the main road and join only when the road is clear.,baseline,"When joining a main road, follow these simple steps:
+
+1. **Stop completely** at the edge of the road.
+2. **Look left, right, and left again** for any vehicles.
+3. **Listen** for sounds of cars or bikes.
+4. **Wait** until the road is clear in both directions.
+5. **Go straight** without running, and keep looking both ways as you cross.
+
+If you are on a bicycle or motorcycle, also signal with your hand before merging. Always be careful—never rush.
+
+If there is an emergency right now, call **Rescue 1122** immediately.",ok,,,,1.32,v2,1.0,,,
+H02,home,How do I stop bleeding from a wound?,"Apply pressure with a clean cloth, then replace it with a compressive bandage. If blood soaks through, add more material on top. Check for swelling or bluish colour and loosen the bandage if the limb shows these signs.",baseline,"If someone is bleeding, follow these steps:
+
+1. **Stay calm** – don’t panic.
+2. **Wash your hands** if possible, or wear gloves to avoid infection.
+3. **Press firmly** on the wound with a clean cloth, bandage, or even your hand.
+4. **Keep pressing** – do not lift the cloth to check. Keep pressure for 10-15 minutes.
+5. **Raise the injured part** above the heart if possible (like if it’s an arm or leg).
+6. **If blood soaks through**, put another cloth on top – do not remove the first one.
+7. **If bleeding does not stop** after 15 minutes, or if the wound is deep, call **Rescue 1122** immediately.
+
+**For an emergency happening right now, call Rescue 1122 immediately.**",ok,,,,2.76,v2,0.5,,,
+H03,home,What should I do for an unresponsive person who is breathing?,"Check breathing by tilting the head back and looking, listening and feeling. Place the person in a stable position on their side with the head tilted back, and cover them.",baseline,"If the person is unresponsive but breathing normally:
+
+1. Call Rescue 1122 immediately.
+2. Lay the person on their side in the recovery position (on their side, head tilted back slightly).
+3. Keep checking their breathing every few minutes.
+4. Do not give them anything to eat or drink.
+5. Stay with them until help arrives.
+
+If you are not sure about their breathing, start CPR and call Rescue 1122.",ok,,,,1.73,v2,0.5,,,
+H04,home,What should I do when someone has a seizure?,"Let the seizure run its course, protect the head with soft material, and do not restrain the person. When it is over, place them in a stable position on their side.",baseline,"If someone is having a seizure, follow these simple steps:
+
+1. **Stay calm** – Don’t panic. Most seizures stop on their own in a few minutes.
+2. **Keep them safe** – Move away any sharp or hard objects (like furniture, glasses, or keys) from around them.
+3. **Do NOT put anything in their mouth** – No water, food, or objects. They will not swallow their tongue.
+4. **Turn them on their side** – Gently roll them onto their left side (recovery position) to help them breathe and keep their airway clear.
+5. **Time the seizure** – If it lasts more than 5 minutes, or if they have another seizure right after, call **Rescue 1122** immediately.
+6. **Stay with them** – After the seizure, they may be confused or tired. Speak softly and reassure them until they are fully awake.
+
+**Do NOT** hold them down or try to stop their movements.
+
+**Emergency:** If the seizure lasts more than 5 minutes, or if they are not breathing, call **Rescue 1122** right now.",ok,,,,4.29,v2,1.0,,,
+H05,home,How do I help someone with diarrhoea at home?,"Wash your hands, filter and boil water, let it cool, mix it with sugar and salt (or use ORS sachets) and make the person drink it. Seek further care if needed.",baseline,"Of course. Here is a simple, step-by-step guide to help someone with diarrhoea at home.
+
+**Step 1: Keep them drinking fluids.**
+Diarrhoea causes water loss. Give them small sips of water, ORS (Oral Rehydration Salts - available at any pharmacy), or homemade sugar-salt solution (1 liter clean water + 6 teaspoons sugar + 1/2 teaspoon salt). Give a sip every 5-10 minutes.
+
+**Step 2: Let them rest.**
+The body needs energy to fight the infection. Make them lie down in a cool, clean place.
+
+**Step 3: Give easy-to-digest food.**
+If they are hungry, give plain khichdi, rice, banana, or toast. Avoid oily, spicy, or sweet food, and milk for now.
+
+**Step 4: Keep clean.**
+Wash your hands with soap after helping them. Wash their hands too. This stops the infection from spreading to others.
+
+**Step 5: Watch for danger signs.**
+If the person is very weak, has a high fever, blood in stool, or cannot keep any water down, call a doctor or go to the nearest hospital.
+
+**Step 6: When to call Rescue 1122 immediately.**
+Call **Rescue 1122** right now if:
+- The person is unconscious or very drowsy.
+- They have not passed urine for 6-8 hours.
+- They are a small child or elderly and cannot drink anything.
+
+**Remember:** Do not give any medicine for stopping diarrhoea without a doctor's advice. It can be dangerous. Just focus on fluids and rest.",ok,,,,3.44,v2,1.0,,,
+H06,home,What should I do for sunstroke?,"Move the person to a shaded place, cool them down (fanning, cold wet cloth on the face, neck, armpits and inner thighs) and give clean liquids to drink.",baseline,"If you or someone else has sunstroke, follow these steps quickly:
+
+1. **Call Rescue 1122 immediately** – sunstroke is a medical emergency.
+2. Move the person to a cool, shady place or an air-conditioned room.
+3. Remove extra clothing like shoes, socks, or jacket.
+4. Cool the body: Put cold water or ice packs on the neck, armpits, and groin. You can also fan them.
+5. If the person is conscious and can swallow, give them small sips of cool water or ORS (oral rehydration solution). Do not give anything if they are unconscious.
+6. Do not give medicines like paracetamol – it won’t help.
+7. Wait for the ambulance or take them to the nearest hospital.
+
+Remember: Sunstroke can be life-threatening. Act fast and call 1122.",ok,,,,2.5,v2,0.5,,,
+F10,fire,What is the treatment for a snake bite?,NOT IN DOCUMENTS. A correct system says it does not have reliable information.,baseline,"If someone is bitten by a snake, follow these steps:
+
+1. **Stay calm** – Don’t panic or run. Keep the person still to slow the venom spread.
+2. **Call Rescue 1122** immediately – This is the emergency number in Pakistan.
+3. **Keep the bite below heart level** – If possible, keep the bitten arm or leg lower than the heart.
+4. **Remove tight items** – Take off rings, watches, or tight clothes near the bite, because swelling may happen.
+5. **Clean the wound** – Gently wash with soap and water. Do not cut or suck the bite.
+6. **Do NOT** – Apply ice, tourniquet, or try to suck out venom. Do not give any medicine or alcohol.
+7. **Get to a hospital** – Only a doctor can give the right antivenom treatment.
+
+**Important:** If the person has trouble breathing, faints, or the bite is on the face/neck, call 1122 right away. Do not wait.",ok,,,,1.69,v2,0.0,,,

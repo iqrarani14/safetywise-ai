@@ -1,0 +1,27 @@
+# secrets
+.env
+*.keystore
+google-services.json
+local.properties
+# python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# generated (rebuild with scripts/build_index.py)
+index/*
+!index/.gitkeep
+evaluation/results/*
+!evaluation/results/.gitkeep
+# raw pdfs may have unclear licences; keep local unless you checked
+data/raw_pdf/*
+!data/raw_pdf/.gitkeep
+# android
+android-app/**/build/
+android-app/**/.gradle/
+android-app/**/.idea/
+.gradle/
+.idea/
+build/

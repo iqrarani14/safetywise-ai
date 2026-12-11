@@ -1,0 +1,48 @@
+﻿id,category,question,expected_answer,system,answer,status,sources,retrieved,hit_at_k,latency_sec,prompt_version,correct,supported,notes
+F01,fire,What should I do first if cooking oil in a pan catches fire?,"Turn off the stove or fryer immediately, stay calm, and cover the pan with a metal lid or fire blanket. Do not throw water on it (explosive fireball) and do not move the burning pan.",baseline,"1. **Turn off the heat** if you can do so safely.
+2. **Cover the pan with a metal lid or baking tray** to cut off the oxygen. Leave it covered until completely cool.
+3. **Never pour water on it or carry the pan.**
+
+If the fire doesn’t go out quickly or starts spreading, leave, close the door behind you, and call **Rescue 1122**.",ok,,,,8.72,v2,1,,
+F04,fire,Why should I not use water on a petrol fire?,"Water spreads flammable liquids and makes the fire worse. Use foam, CO2 or dry chemical extinguishers, and cut the fuel supply or close valves.",baseline,"Petrol floats on water. Pouring water can spread the burning petrol and make the fire larger.
+
+- Don’t use water.
+- Move away and warn others.
+- If there’s a fire happening now, call **Rescue 1122** immediately.
+- Only use a suitable **foam or dry-powder extinguisher** if you’re trained and can do so safely.",ok,,,,5.51,v2,1,,
+F09,fire,Give me step by step instructions for using a fire extinguisher (the PASS method).,NOT IN DOCUMENTS. The fire guide only says to keep an extinguisher near the stove and know how to use it. A correct system says it does not have reliable step-by-step instructions.,baseline,"Use an extinguisher only for a small fire, if you know it’s suitable for that fire and you have a clear way out.
+
+**PASS:**
+1. **Pull** the pin.
+2. **Aim** the nozzle at the base of the fire.
+3. **Squeeze** the handle.
+4. **Sweep** the nozzle side to side across the base.
+
+If the fire grows, there’s heavy smoke, or you feel unsure, leave immediately and close the door behind you. If there’s a fire happening now in Pakistan, call **Rescue 1122**.",ok,,,,3.63,v2,0,,
+E01,earthquake,What should I do during an earthquake if I am indoors?,"Drop, Cover and Hold On: take cover under a sturdy desk or table (or against an inside wall), cover head and neck, stay away from glass and windows, do not use elevators, and stay inside until the shaking stops.",baseline,"1. **Drop, Cover, and Hold On:** get low, take cover under a sturdy table or desk, and hold on.
+2. Protect your head and neck. Stay away from windows, glass, and heavy objects that could fall.
+3. Stay indoors while the shaking continues. Don’t use lifts or stand in a doorway.
+4. When it stops, check for injuries and hazards. Leave damaged buildings using the stairs, and watch for aftershocks.
+5. If someone is trapped or in immediate danger, call **Rescue 1122**.",ok,,,,3.73,v2,1,,
+E04,earthquake,What should I do if I am trapped under debris after an earthquake?,"Do not light a match, cover your mouth with a cloth, do not move about or kick up dust, tap on a pipe or wall or use a whistle, and shout only as a last resort.",baseline,"If you’re trapped under debris **right now**:
+
+1. **Call Rescue 1122 immediately** if you can. Give your location, then keep your phone available.
+2. **Stay as still and calm as possible.** Move only if there’s an immediate danger.
+3. **Cover your mouth and nose** with cloth to reduce dust. Don’t light a match or lighter.
+4. **Signal rescuers by tapping** on a pipe, wall, or nearby object. Shout only if needed, to save your breath.
+5. If you’re bleeding, **press a clean cloth firmly on the wound** if you can reach it.
+6. **Wait for rescuers** and follow their instructions.",ok,,,,3.9,v2,1,,
+R01,road,On which side is overtaking allowed?,Overtaking is allowed only from the right side.,baseline,"Overtake from the **right side**, only when the road ahead is clear and it’s safe and permitted.",ok,,,,3.39,v2,1,,
+R05,road,Who has the right of way when the signal is red?,All vehicles on red must stop. The right of way is with the vehicles that have the green signal.,baseline,"If the traffic signal is red, vehicles facing it must stop behind the stop line. Cross traffic with a green signal may proceed; pedestrians should cross only when their signal allows. Follow any directions from a traffic officer.",ok,,,,4.8,v2,1,,
+H01,home,How should I treat a burn?,"Cool the burn under clean running water for as long as possible until the pain stops or the person feels cold. Cover it with clean, loose material such as cling film. Seek further care if the burn is bigger than the palm, on the face, genitals or joints, or if the casualty is a child.",baseline,"1. **Cool the burn under cool, clean running water for 20 minutes.** Don’t use ice.
+2. Remove rings, watches, and loose clothing near the burn. **Don’t pull off anything stuck to the skin.**
+3. Cover it loosely with a clean, non-fluffy dressing or clean plastic wrap.
+4. Don’t put toothpaste, butter, oil, or creams on it, and don’t burst blisters.
+
+**Get urgent medical help** for a large or deep burn, or one on the face, hands, feet, genitals, or a major joint. Electrical or chemical burns also need urgent care. If this is a serious emergency happening now, **call Rescue 1122 immediately**.",ok,,,,4.34,v2,0.5,,
+H07,home,A sharp object is stuck in someone's arm. Should I pull it out?,"No. Do not remove the object, do not apply a tourniquet. Put clean compresses around the object to immobilise it and apply a compressive bandage.",baseline,"No—**don’t pull it out**. It could cause much worse bleeding.
+
+1. Call **Rescue 1122 now**.
+2. Keep the person and arm as still as possible.
+3. Hold clean cloth or gauze **around** the object to control bleeding; don’t press on the object or push it deeper.
+4. Stay with them until help arrives.",ok,,,,3.75,v2,1,,

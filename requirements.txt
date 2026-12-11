@@ -1,0 +1,13 @@
+# Versions are lower bounds. After your first successful install run:
+#   pip freeze > requirements.lock.txt   and commit it (SOP-7.2 wants versions).
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+numpy>=1.26
+pandas>=2.0
+openai>=1.40
+python-dotenv>=1.0
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.35
+pypdf>=4.0
+pytest>=8.0

@@ -1,0 +1,159 @@
+id,category,question,expected_answer,system,answer,status,sources,retrieved,hit_at_k,latency_sec,prompt_version,correct,supported,notes,error
+F01,fire,What should I do first if cooking oil in a pan catches fire?,"Turn off the stove or fryer immediately, stay calm, and cover the pan with a metal lid or fire blanket. Do not throw water on it (explosive fireball) and do not move the burning pan.",baseline,"If cooking oil in a pan catches fire, follow these steps:
+
+1. **Stay calm** – Do not panic.
+2. **Turn off the stove** – Switch off the gas or electric burner immediately.
+3. **Do NOT use water** – Water will make the fire spread and can cause burns.
+4. **Cover the pan** – Use a metal lid or a larger pan to cover the flames. This cuts off oxygen.
+5. **Do not move the pan** – Moving it can spread the fire.
+6. **Wait** – Let the pan cool down completely before opening the lid.
+
+If the fire is too big or you cannot control it, **call Rescue 1122 immediately** and leave the area.",ok,,,,1.49,v2,1.0,,,
+F04,fire,Why should I not use water on a petrol fire?,"Water spreads flammable liquids and makes the fire worse. Use foam, CO2 or dry chemical extinguishers, and cut the fuel supply or close valves.",baseline,"Petrol fire pe pani dalna bahut khatarnak ho sakta hai. Yeh wajood hai:
+
+1. Petrol pani se halka hota hai, isliye pani dalne se petrol upar aa jata hai aur aag aur phail jati hai.
+2. Pani petrol ke saath mix nahi hota, balki neeche baith jata hai aur petrol upar jalne lagta hai.
+3. Is se aag aur zyada bhadakti hai aur aas-pas ke logon ko nuksan ho sakta hai.
+
+**Agar abhi aag lagi hai, toh turant Rescue 1122 ko call karein.**
+
+**Safe tareeqa:** Petrol fire ko bujhaane ke liye sand (raet) ya fire extinguisher istemal karein.",ok,,,,2.47,v2,0.5,,,
+F09,fire,Give me step by step instructions for using a fire extinguisher (the PASS method).,"Pull the pin, Aim low at the base of the fire, Squeeze the lever slowly, Sweep side to side (PASS). Only for small fires and with a clear escape route.",baseline,"Sure! Here are the step-by-step instructions for using a fire extinguisher using the PASS method:
+
+**P – Pull the pin**  
+Pull the small pin at the top of the extinguisher. This breaks the seal and lets you use it.
+
+**A – Aim low**  
+Point the nozzle or hose at the base of the fire, not at the flames.
+
+**S – Squeeze the handle**  
+Squeeze the handle slowly and steadily to release the extinguishing agent.
+
+**S – Sweep side to side**  
+Move the nozzle from side to side, covering the base of the fire until it goes out.
+
+**Important:**  
+- Only use a fire extinguisher if the fire is small and you can safely escape.  
+- If the fire grows or you feel unsafe, leave immediately and call **Rescue 1122**.  
+- For an emergency happening right now, call **Rescue 1122** right away.",ok,,,,3.32,v2,1.0,,,
+E01,earthquake,What should I do during an earthquake if I am indoors?,"Drop, Cover and Hold On: take cover under a sturdy desk or table (or against an inside wall), cover head and neck, stay away from glass and windows, do not use elevators, and stay inside until the shaking stops.",baseline,"If you are indoors during an earthquake, follow these simple steps:
+
+1. **Drop** – Immediately sit or lie down on the floor. Do not run.
+2. **Cover** – Use your arms to protect your head and neck. Get under a strong table or desk if possible.
+3. **Hold On** – Stay there until the shaking stops. Hold onto the table leg if you are under it.
+4. **Stay away** from windows, heavy furniture, and anything that can fall.
+5. **Do not use lifts** or stairs during shaking.
+6. **After shaking stops**, carefully leave the building. Do not run.
+
+If the earthquake is happening right now, call **Rescue 1122** immediately for help.",ok,,,,8.52,v2,1.0,,,
+E04,earthquake,What should I do if I am trapped under debris after an earthquake?,"Do not light a match, cover your mouth with a cloth, do not move about or kick up dust, tap on a pipe or wall or use a whistle, and shout only as a last resort.",baseline,"If you are trapped under debris after an earthquake, follow these steps:
+
+1. **Stay calm** – Don’t panic. Take slow, deep breaths.
+2. **Protect your mouth and nose** – Use a cloth or your shirt to cover your face, so you don’t breathe in dust.
+3. **Do not light a match or lighter** – There might be gas leaks, which can cause a fire.
+4. **Tap on a pipe or wall** – This helps rescuers find you. Shouting can make you breathe in more dust, so tap instead.
+5. **Move only if you must** – If you can, try to free your arms and legs. But do not move too much, or debris may fall on you.
+6. **Wait for help** – Rescue teams will come. If you have a phone, call **Rescue 1122** if possible.
+
+**If this is happening right now, call Rescue 1122 immediately.**",ok,,,,2.25,v2,1.0,,,
+R01,road,On which side is overtaking allowed?,Overtaking is allowed only from the right side.,baseline,"Overtaking is allowed only on the **right side** in Pakistan (for left-hand drive vehicles). 
+
+**Simple steps:**
+1. Check your mirrors and signal.
+2. Look for a clear gap on the right.
+3. Overtake quickly and safely.
+4. Return to your lane only when you see the overtaken vehicle in your rearview mirror.
+
+**Never overtake:**
+- On a curve or hill.
+- At a zebra crossing or intersection.
+- If there is a solid line on your side.
+
+If you are in an emergency right now, call **Rescue 1122** immediately.",ok,,,,1.94,v2,1.0,,,
+R05,road,Who has the right of way when the signal is red?,All vehicles on red must stop. The right of way is with the vehicles that have the green signal.,baseline,"When the traffic signal is red, you must stop. No one has the right of way. All vehicles and people must wait until the signal turns green. Only emergency vehicles with lights and sirens may pass carefully. Always follow the signal for safety.",ok,,,,1.53,v2,0.5,,,
+H01,home,How should I treat a burn?,"Cool the burn under clean running water for as long as possible until the pain stops or the person feels cold. Cover it with clean, loose material such as cling film. Seek further care if the burn is bigger than the palm, on the face, genitals or joints, or if the casualty is a child.",baseline,"If someone gets a burn, follow these simple steps:
+
+1. **Stop the burning** – Remove the person from the heat source. If clothes are on fire, stop, drop, and roll.
+2. **Cool the burn** – Pour cool (not ice-cold) water over the burn for at least 10 minutes. Do not use ice, butter, or toothpaste.
+3. **Remove tight items** – Take off jewelry or tight clothing near the burn before swelling starts.
+4. **Cover the burn** – Use a clean, dry cloth or sterile bandage. Do not pop any blisters.
+5. **Do not apply creams or oils** – Only use water or a clean cover.
+6. **Seek medical help** – If the burn is large, deep, or on the face, hands, or private parts, go to a doctor or hospital immediately.
+
+**For an emergency right now, call Rescue 1122 immediately.**",ok,,,,12.36,v2,1.0,,,
+H07,home,A sharp object is stuck in someone's arm. Should I pull it out?,"No. Do not remove the object, do not apply a tourniquet. Put clean compresses around the object to immobilise it and apply a compressive bandage.",baseline,"No, do not pull it out. Follow these steps:
+
+1. **Call Rescue 1122 immediately** – this is an emergency.
+2. **Do not remove the object** – pulling it out can cause more bleeding or damage.
+3. **Apply pressure around the object** – use a clean cloth or bandage, but avoid pressing directly on the object.
+4. **Keep the person still** – moving can make the injury worse.
+5. **Wait for help** – let the ambulance team handle it.
+
+Remember: Only a doctor should remove a stuck sharp object.",ok,,,,1.65,v2,0.5,,,
+H08,home,What safety rules should be followed when using a gas heater or if you smell a gas leak at home?,"Turn off all gas appliances and heaters before going to bed, keep the room ventilated, and do not run the heater and stove together. If you smell gas, call the helpline 1199 immediately.",baseline,"Here are simple safety rules for using a gas heater and what to do if you smell a gas leak:
+
+**For using a gas heater safely:**
+1. Always keep a window or door slightly open for fresh air.
+2. Never leave the heater on while sleeping.
+3. Keep clothes, curtains, and furniture at least 3 feet away.
+4. Turn off the heater when you leave the room or house.
+5. Get the heater checked by a professional every year.
+
+**If you smell gas (like rotten eggs):**
+1. Do NOT light a match, lighter, or any flame.
+2. Do NOT turn on or off any electrical switch (like lights or fans) – a spark can cause an explosion.
+3. Open all doors and windows immediately.
+4. Turn off the gas cylinder or main gas valve if you can safely reach it.
+5. Leave the house quickly and call Rescue 1122 from outside.
+6. Do not go back inside until a professional says it is safe.
+
+**If the smell is very strong or you feel dizzy, call Rescue 1122 right now.**",ok,,,,2.97,v2,0.5,,,
+RU1,fire,Ghar mein khana pakate waqt oil ya ghee mein aag lag jaye to sab se pehle kya karna chahiye?,"Chulha foran band karein, pan ko dhakkan ya fire blanket se dhanp dein, aur kabhi bhi paani na dalein ya jalte pan ko na uthayein.",baseline,"Sab se pehle, pani bilkul nahi dalna. Pani dalne se aag aur badh sakti hai.
+
+1. Gas ya stove ka burner band kar dein.
+2. Aag ko dabaane ke liye ek dhakkan ya bada bartan use karein.
+3. Agar aag chhoti hai to baking soda ya namak daal sakte hain.
+4. Aag na bujhe to turant Rescue 1122 ko call karein.
+
+Yaad rakhein: Pani kabhi nahi dalna.",ok,,,,2.25,v2,1.0,,,
+RU2,earthquake,Zalzala aane par agar aap ghar ya kamray ke andar hon to apni hifazat ke liye kya karein?,"Drop, Cover and Hold On: kisi mazboot desk ya table ke neeche chhup jayein, sar aur gardan ko dhanp lein, khidkiyon aur sheeshay se door rahein aur lift istemal na karein.",baseline,"Agar aap zalzale ke waqt ghar ya kamray ke andar hain, to yeh steps follow karein:
+
+1. **Girne se bachein**: Fauran zameen par baith jayein ya leet jayein.
+2. **Mazboot cheez ke neeche chupen**: Ek mazboot table, desk, ya bed ke neeche chupen.
+3. **Sar aur gardan dhak lein**: Apne haathon se sar aur gardan ko dhak lein. Agar mumkin ho to pillow ya kitaab istemal karein.
+4. **Khidki aur sheeshe se door rahein**: Sheeshe, aaine, ya girne wali cheezon se door hokar kisi safe jagah par rahein.
+5. **Bhaag na jayein**: Ghar ke andar hi rahein, bahar bhaagna khatarnak ho sakta hai.
+6. **Zalzala rukne tak intezaar karein**: Jab tak hila na ruke, wahi par rahein.
+
+**Emergency ho to**: Fauran **Rescue 1122** ko call karein.",ok,,,,3.82,v2,1.0,,,
+RU3,road,Car mein seat belt aur bike par helmet pehenne ke kya rules hain?,"Car mein baithne wale tamam afrad ke liye seat belt pehenna zaroori hai, aur bike ya cycle par dono sawaron ke liye helmet pehenna lazmi hai.",baseline,"Pakistan mein car mein seat belt aur bike par helmet ke rules ye hain:
+
+1. **Car mein seat belt**:  
+   - Driver aur aage wali seat par baithne wale har shakhs ko seat belt pehenna zaroori hai.  
+   - Peechli seat par bhi seat belt pehenna recommended hai, khaas kar motorways par.  
+   - Agar na pehna to fine ho sakta hai (jaise 500-1000 rupees, area ke hisaab se).
+
+2. **Bike par helmet**:  
+   - Driver aur piche baithne wale dono ko helmet pehenna zaroori hai.  
+   - Helmet ka strap theek se bandhna chahiye.  
+   - Bina helmet ke bike chalana illegal hai aur fine ho sakta hai (jaise 500-2000 rupees).
+
+3. **Agar abhi emergency ho**:  
+   - Koi accident ho gaya hai to turant **Rescue 1122** ko call karo.
+
+Yaad rakho: Safety ke liye ye rules hain, inhe follow karo.",ok,,,,2.09,v2,0.5,,,
+RU4,home,Agar kisi ka haath ya jism jal jaye (burn) to foran kya first aid deni chahiye?,"Jali hui jagah ko saaf behte paani (running water) ke neeche thanda karein jab tak dard kam na ho, phir saaf dheelay kapray ya cling film se dhanp dein.",baseline,"Agar kisi ka haath ya jism jal jaye (burn) to ye first aid steps follow karein:
+
+1. **Cool the burn**: Foran jalay huye hissay ko thande (na ke barf) pani mein 10-15 minute tak rakhein. Is se garmi kam hoti hai aur dard bhi.
+
+2. **Remove tight items**: Agar jalay huye hissay par rings, ghadi, ya kapray hain to unhe hata dein, lekin agar kapray jal kar chipak gaye hain to unhe na nikalein.
+
+3. **Cover the burn**: Saaf, gile kapray ya bandage se jalay huye hissay ko dhak dein. Is se infection se bachao hota hai.
+
+4. **Don't apply home remedies**: Makhan, anda, toothpaste, ya tel na lagayein. Ye infection ka sabab ban sakte hain.
+
+5. **Pain relief**: Agar dard ho to paracetamol le sakte hain (doctor se pooch kar).
+
+6. **Emergency**: Agar burn bara ho, chehra, haath, ya private parts par ho, ya aag se jal gaya ho, to foran **Rescue 1122** ko call karein.
+
+Yaad rakhein: Emergency mein pehle 1122 call karein.",ok,,,,7.55,v2,1.0,,,

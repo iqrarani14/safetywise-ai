@@ -1,0 +1,6 @@
+# AI-use statement (SOP-9.7, required in the report)
+
+Tool: Claude (Sonnet 5.5) and Gemini (Web Assistant)
+Used for: Explaining OpenRouter API error codes (such as rate-limit and empty-response exceptions in `src/llm.py`), debugging CSV logging in `evaluation/run_eval.py`, and formatting Markdown tables for documentation.
+What the team did with the output: Reviewed all suggested error-handling logic, tested every code change locally against our FAISS index and OpenRouter endpoint, and rewrote documentation text in our own words to accurately reflect our specific dataset and evaluation metrics.
+Parts of the project written without AI assistance: Collection, cleaning, and metadata tagging of all 7 safety source documents (`data/raw/`); authoring the 39 evaluation questions and reference ground-truth answers (`evaluation/questions.csv`); configuring chunking (`CHUNK_WORDS`, `CHUNK_OVERLAP`) and retrieval (`TOP_K`, `MIN_SCORE`) parameters; manual scoring (`correct` and `supported`) of all 78 dev and test responses; error analysis; and the Streamlit user interface (`app/streamlit_app.py`).

@@ -8,7 +8,7 @@ and the SafetyWise Android app (separate Mobile Application Development project,
 **Team:** Um e Habiba (4674-FOC/BSSE/F23), Iqra Rani (4719-FOC/BSSE/F23), Javeria Waheed (4647-FOC/BSSE/F23)
 (three members approved by the instructor)
 **Categories (same as the app):** fire, earthquake, road, home
-**Demo link:** TODO   **Demo video:** TODO
+**Demo link:** [https://safetywise-ai-bbsmwnkh4jtbt5ltozffwp.streamlit.app]   **Demo video:** TODO
 
 ## What it does
 - **Ask**: answers with cited sources (RAG) and a plain-LLM comparison switch

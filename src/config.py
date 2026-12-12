@@ -36,7 +36,8 @@ PROMPT_VERSION = os.getenv("PROMPT_VERSION", "v1")
 APP_API_KEY = os.getenv("APP_API_KEY", "")
 
 DISCLAIMER = (
-    "SafetyWise gives learning guidance and can make mistakes. It is not a "
+    "SafetyWise gives learning guidance and can make mistakes. "
+    "It must not be used for medical, legal or financial decisions and is not a "
     "substitute for professional or emergency help. In an emergency call Rescue 1122."
 )
 EMERGENCY_NOTICE = "If this is happening right now, stop reading and call Rescue 1122 immediately."

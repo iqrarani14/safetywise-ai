@@ -6,8 +6,9 @@ from . import config, llm
 from .config import PROMPTS_DIR
 
 EMERGENCY_WORDS = ["fire right now", "on fire", "burning", "bleeding", "not breathing", "unconscious",
-                   "trapped", "gas leak", "electric shock", "choking", "earthquake now", "help me",
-                   "abhi aag", "aag lag", "madad"]
+                   "trapped", "gas leak", "smell gas", "smells like gas", "gas smell", "electric shock",
+                   "choking", "earthquake now", "help me",
+                   "abhi aag", "aag lag", "madad", "gas ki smell", "gas leak ho"]
 
 
 def load_prompt(name: str, version: str = config.PROMPT_VERSION) -> str:

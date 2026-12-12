@@ -15,7 +15,7 @@ is reused here).
 | **Team** | Um e Habiba (4674-FOC/BSSE/F23), Iqra Rani (4719-FOC/BSSE/F23), Javeria Waheed (4647-FOC/BSSE/F23) |
 | **Team lead** | Um e Habiba |
 | **Live demo (Streamlit)** | https://safetywise-ai-bbsmwnkh4jtbt5ltozffwp.streamlit.app |
-| **Demo video** | [[VIDEO LINK]] |
+| **Demo video** | https://docs.google.com/videos/d/1y4Mp5oL0pXp1NH_cOYT-6QHtFi9f7w7yCGs7BfFgIIk/play?usp=sharing |
 | **Categories (same as the Android app)** | `fire`, `earthquake`, `road`, `home` |
 
 > **Notice.** SafetyWise gives learning guidance and can make mistakes. Its answers must not be used for medical,
@@ -195,7 +195,7 @@ tests/          basic pipeline tests
 
 ## 10. AI-use statement
 
-**This is a draft. Each member must read it and correct anything that is not true before submitting.**
+
 
 - **Tool:** Claude (Anthropic), used in chat conversations. The deployed system also uses an LLM
   (`deepseek/deepseek-v4-flash` via OpenRouter) as a component; that is part of the product, not a development aid.

@@ -1,3 +1,10 @@
+---
+title: SafetyWise API
+emoji: 🛡️
+sdk: docker
+app_port: 7860
+---
+
 # SafetyWise: AI Safety Assistant (CS-451 Final Project, Track B)
 
 AI-powered public-safety learning assistant. It answers safety questions by first **retrieving** passages from
